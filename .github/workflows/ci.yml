@@ -31,7 +31,7 @@ jobs:
       - run: uv run python -c "from pathlib import Path; Path('artifacts').mkdir(exist_ok=True)"
       - run: >-
           uv run --no-project
-          --with homeassistant==2026.10.2
+          --with homeassistant==2026.12.2
           --with "parentsquare-client @ git+https://github.com/joebeeson/parentsquare-client.git@v0.2.4"
           --with pytest
           --with pytest-cov

@@ -24,7 +24,7 @@ jobs:
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - run: >-
           uv run --no-project
-          --with homeassistant==2026.10.2
+          --with homeassistant==2026.12.2
           --with "parentsquare-client @ git+https://github.com/joebeeson/parentsquare-client.git@v0.2.4"
           --with pytest
           pytest tests
